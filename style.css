@@ -1,0 +1,7 @@
+:root{color-scheme:light dark}
+body{font:15px system-ui,sans-serif;max-width:900px;margin:24px auto;padding:0 16px}
+#drop{border:2px dashed #888;border-radius:8px;padding:20px;text-align:center}
+textarea{width:100%;box-sizing:border-box;height:200px;font:12px monospace}
+.cols{display:flex;gap:12px;flex-wrap:wrap}.cols>div{flex:1;min-width:280px}
+button,select{padding:8px 14px;margin:8px 6px 8px 0}
+#err{color:#d33}#warn{color:#b80}

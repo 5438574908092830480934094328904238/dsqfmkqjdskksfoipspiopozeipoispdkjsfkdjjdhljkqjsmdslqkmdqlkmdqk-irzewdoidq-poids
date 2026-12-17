@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Psych → Roblox Chart Converter</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<h1>Psych → Roblox Chart Converter</h1>
+<div id="drop">Drop a chart .json here, or <input type="file" id="file" accept=".json"></div>
+<div class="cols">
+<div><h3>Original (paste or preview)</h3><textarea id="in"></textarea></div>
+<div><h3>Converted</h3><textarea id="out" readonly></textarea></div>
+</div>
+<label>Difficulty <select id="diff"><option>Easy</option><option selected>Normal</option><option>Hard</option></select></label>
+<button id="go">Convert</button><button id="dl" disabled>Download</button>
+<button id="copy" disabled>Copy JSON</button><button id="mod" disabled>Copy as ModuleScript</button>
+<p id="status">Waiting for a chart.</p><div id="err"></div><ul id="warn"></ul>
+<script src="script.js"></script></body></html>
